@@ -1,0 +1,238 @@
+/*
+Name: Justin Barnum
+Date: April 26, 2026
+File: styles.css
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, div, h1, h2, h3, p, ul, li, a, img, table, th, td, section, audio {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===== FIX: SMALL GALLERY IMAGES ===== */
+.photo-card img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.photo-card {
+    text-align: center;
+    padding: 1em;
+}
+
+/* Hide desktop nav and nav links on mobile */
+.tab-desk, #nav-links {
+    display: none;
+}
+
+/* Mobile nav */
+.mobile-nav {
+    position: relative;
+    background-color: #4645a8;
+}
+
+.mobile-nav a {
+    color: #ffffff;
+    background-color: #4645a8;
+    text-align: center;
+    font-size: 1.5em;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+.mobile-nav a.nav-icon {
+    position: absolute;
+    top: 0.5em;
+    right: 0.5em;
+    padding: 2%;
+}
+
+.nav-icon div {
+    height: 40px;
+    width: 40px;
+}
+
+/* Navigation */
+nav ul {
+    list-style-type: none;
+    background-color: #4645a8;
+    text-align: center;
+    padding: 0.5em 0;
+}
+
+nav li {
+    display: block;
+    border-bottom: 1px solid #ffffff;
+}
+
+nav li a {
+    display: block;
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 0.5em 0;
+}
+
+/* Header */
+header {
+    text-align: center;
+    background-color: #373684;
+    color: #ffffff;
+    padding: 1em 0;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+}
+
+header figure img {
+    width: 150px;
+    margin: 0 auto;
+}
+
+header figcaption {
+    margin-top: 0.5em;
+}
+
+/* Main */
+main {
+    padding: 2%;
+    font-family: 'Roboto', Verdana, Geneva, sans-serif;
+}
+
+/* Cards */
+.card {
+    padding: 2%;
+    margin: 2%;
+    background-color: #f6eee4;
+    border-radius: 10px;
+}
+
+/* Hover */
+.card,
+.project-card,
+.photo-card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover,
+.project-card:hover,
+.photo-card:hover {
+    transform: scale(1.03);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    font-size: 0.85em;
+    background-color: #373684;
+    color: #ffffff;
+    padding: 1em 0;
+}
+
+footer a {
+    color: #f6eee4;
+    text-decoration: none;
+}
+
+/* Social icons */
+.social img {
+    width: 40px;
+    margin: 0.5em;
+}
+
+/* ===== TABLET ===== */
+@media screen and (min-width: 768px) {
+
+    .mobile-nav {
+        display: none;
+    }
+
+    .tab-desk {
+        display: block;
+    }
+
+    nav li {
+        display: inline-block;
+        border-bottom: none;
+        margin: 0 10px;
+    }
+
+    main {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    /* KEEP IMAGES SMALL */
+    .photo-card img {
+        width: 150px;
+    }
+
+    footer {
+        overflow: auto;
+    }
+
+    .copyright {
+        float: left;
+        width: 65%;
+    }
+
+    .social {
+        float: right;
+        width: 25%;
+        text-align: right;
+    }
+}
+
+/* ===== DESKTOP ===== */
+@media screen and (min-width: 1024px) {
+
+    main {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    body {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    nav li a:hover {
+        background-color: #ffffff;
+        color: #373684;
+        border-radius: 5px;
+    }
+
+    /* KEEP IMAGES SMALL */
+    .photo-card img {
+        width: 150px;
+    }
+
+    .social img:hover {
+        transform: scale(1.1);
+    }
+}
+
+/* MOBILE TWEAKS */
+@media screen and (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    header h2 {
+        font-size: 1em;
+    }
+
+    nav li a {
+        font-size: 1em;
+    }
+}
